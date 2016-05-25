@@ -30,6 +30,7 @@ The available information for name matching consists of one or more of the follo
 * Handle spelling/orthographic variations gracefully, including switches between Latin genders
 * Handle rancid garbage such as aff. cf. sp. and voucher names.
 * Handle author abbreviations
+* Things that don't fit into the general flow of the algorithm should be rules-based and driven by an engine, rather than hard coded.
 
 ### Index building
 
