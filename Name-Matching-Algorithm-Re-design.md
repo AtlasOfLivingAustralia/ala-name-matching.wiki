@@ -15,12 +15,13 @@ The available information for name matching consists of one or more of the follo
 * A rank
 * Location information
 * Date information
-* A taxonID, scientificNameID or taxonConceptID, potentially from a different vocabulary
+* A taxonID, scientificNameID or taxonConceptID, potentially from a different namespace. These provide hints as to previous matches.
 
 ## Requirements
 
-* The matched name represents the lowest-ranked taxon that matches *all* the information available
-  * Exactly how we handle partial matches needs to be developed
+* The matched name represents the lowest-ranked taxon that is *most* compatible with *all* the information available
+  * Or, if you prefer, the lowest-ranked taxon that does not conflict with the information available
+  * Exactly how we handle contradictory information is yet to be developed
 * Use the entirety of the information available at all times. This includes higher-order taxonomic information
 * Allow spatial information to be used for things like excluded and misapplied names, as well as sanity checking
 * Allow date information to be used to match names that existed at the time. This includes things like resolving parent-child synonyms where the original species has been moved to be a subspecies.
