@@ -46,5 +46,5 @@ See https://github.com/AtlasOfLivingAustralia/bie-index/wiki/Index-building-re-d
 
 ## Matching
 
-To be erected here. A shiny new algorithm.
+To be erected here. A shiny new algorithm. See https://github.com/AtlasOfLivingAustralia/data-management/issues/176
 
